@@ -1,1 +1,1 @@
-Welcome to the diybiosphere.io wiki!
+Welcome to the DIYbio.sphere.dir wiki
